@@ -1,20 +1,23 @@
-# 📚 RAGSource
+# RAGSource
 
-> A citation-first RAG knowledge assistant for PDF documents, built with Python and FastAPI.
+**Ask a question about a PDF and inspect the passages behind the answer.**
 
-RAGSource turns a collection of PDFs into a searchable knowledge base. It extracts page-level
-text, creates overlapping chunks, generates semantic embeddings, retrieves the most relevant
-evidence, and produces an answer with traceable source markers.
+RAGSource is a Python and FastAPI service that indexes text by document and page. It retrieves passages by semantic similarity and passes qualifying evidence to an answer generator.
 
-The project is designed as a portfolio-ready demonstration of practical AI engineering:
-retrieval, grounding, citation metadata, provider abstraction, API design, persistence, tests,
-and containerization.
+[API examples](#api) · [Local setup](#run-locally) · [Retrieval logic](src/ragsource/service.py) · [Tests](tests/test_service.py)
 
-## Why this project?
+## What happens when evidence is missing?
 
-Generic chatbots can answer fluently without showing where their claims came from. RAGSource
-uses a citation-first pipeline: every retrieved passage retains its document name and PDF page,
-and the generator is instructed to answer only from that context.
+The [service tests](tests/test_service.py) use a small synthetic index, a deterministic embedder and a recording generator. They exercise two decisions without a network call.
+
+| Question | Expected response |
+| --- | --- |
+| `Python?` | The first source is `guide.pdf`, page 4. Its passage enters the model context as `[S1]`. |
+| `unrelated question` | No passage clears the threshold. The answer reports insufficient evidence and returns an empty source list. |
+
+`grounded: true` means the retriever found qualifying context. Readers still need to compare each generated claim with the cited text.
+
+After installing the development dependencies, run `python -m pytest -q tests/test_service.py`. To compare this approach with lexical FAQ search, see [SourceDesk](https://github.com/engdareenbassamesleem/AI-Chatbot-WebApp).
 
 ## Features
 
@@ -182,8 +185,4 @@ ragsource/
 
 ## License
 
-MIT
-
-## Reviewer entry points
-
-Start with src/ragsource/service.py to follow one question through retrieval, thresholding, source metadata and generation. Then inspect tests/test_service.py. The grounded flag indicates that retrieval met the configured threshold; it does not independently verify every generated claim. For a smaller dependency-free lexical retrieval example, see [SourceDesk](https://github.com/engdareenbassamesleem/AI-Chatbot-WebApp).
+[MIT](LICENSE)
