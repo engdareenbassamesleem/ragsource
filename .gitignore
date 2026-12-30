@@ -10,3 +10,5 @@ data/
 dist/
 *.egg-info/
 
+evaluation/report.json
+evaluation/fastembed.json

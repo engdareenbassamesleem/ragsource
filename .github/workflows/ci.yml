@@ -25,3 +25,10 @@ jobs:
         run: ruff format --check .
       - name: Tests
         run: pytest
+      - name: Offline statistical benchmark
+        run: python -m ragsource.evaluation
+      - name: Upload evaluation report
+        uses: actions/upload-artifact@v4
+        with:
+          name: ragsource-evaluation
+          path: evaluation/report.json
