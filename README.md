@@ -130,6 +130,19 @@ ruff format --check .
 
 The tests use deterministic fakes, so they do not require a model download or external API key.
 
+## Statistical evaluation
+
+Run a reproducible 39-query benchmark with an offline lexical baseline:
+
+```bash
+python -m ragsource.evaluation
+```
+
+For the semantic FastEmbed model, use `--embedder fastembed` (initial model download).
+The experiment reports retrieval, abstention, citation and latency metrics with
+uncertainty intervals; it does not judge generated answer correctness.
+See the [evaluation protocol](evaluation/README.md) for dataset, formulas and limitations.
+
 ## Project structure
 
 ```text

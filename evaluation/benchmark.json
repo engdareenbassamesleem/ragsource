@@ -1,0 +1,398 @@
+{
+  "version": "1.0.0",
+  "description": "Hand-authored fictional documents and page-level relevance judgments. No real organization or external data.",
+  "pages": [
+    {
+      "document_id": "admissions",
+      "page": 1,
+      "filename": "admissions.pdf",
+      "text": "Applications for the fictional Cedar Academy close on 14 March. Submit the application form and academic transcript."
+    },
+    {
+      "document_id": "admissions",
+      "page": 2,
+      "filename": "admissions.pdf",
+      "text": "Cedar Academy applicants pay no application fee. An admission deposit of 120 credits is due after acceptance."
+    },
+    {
+      "document_id": "admissions",
+      "page": 3,
+      "filename": "admissions.pdf",
+      "text": "Cedar Academy accepts a national identity card for initial applications. A passport is required before enrollment."
+    },
+    {
+      "document_id": "library",
+      "page": 1,
+      "filename": "library.pdf",
+      "text": "The Birch Library lends five books per member for 21 days. Renewals are allowed twice."
+    },
+    {
+      "document_id": "library",
+      "page": 2,
+      "filename": "library.pdf",
+      "text": "Birch Library is closed on Thursdays. On Fridays it opens at 10 AM."
+    },
+    {
+      "document_id": "library",
+      "page": 3,
+      "filename": "library.pdf",
+      "text": "Lost Birch Library books incur a replacement charge of 35 credits."
+    },
+    {
+      "document_id": "refunds",
+      "page": 1,
+      "filename": "refunds.pdf",
+      "text": "Orchid Store customers may request a refund within 14 calendar days of delivery. Return shipping is paid by the customer."
+    },
+    {
+      "document_id": "refunds",
+      "page": 2,
+      "filename": "refunds.pdf",
+      "text": "Orchid Store refunds are processed within five business days after inspection. Gift cards are non-refundable."
+    },
+    {
+      "document_id": "travel",
+      "page": 1,
+      "filename": "travel.pdf",
+      "text": "Maple Research visits last six weeks. Participants receive a weekly stipend of 200 credits."
+    },
+    {
+      "document_id": "travel",
+      "page": 2,
+      "filename": "travel.pdf",
+      "text": "Maple Research travel reimbursement requires original receipts and is capped at 400 credits."
+    },
+    {
+      "document_id": "technical",
+      "page": 1,
+      "filename": "technical.pdf",
+      "text": "Nimbus API access tokens expire after 60 minutes. Generate a new token using the refresh endpoint."
+    },
+    {
+      "document_id": "technical",
+      "page": 2,
+      "filename": "technical.pdf",
+      "text": "Nimbus API permits 100 requests per minute. Excess requests receive status code 429."
+    },
+    {
+      "document_id": "technical",
+      "page": 3,
+      "filename": "technical.pdf",
+      "text": "Nimbus API backups run daily at 02:00 UTC. Backup retention is 30 days."
+    },
+    {
+      "document_id": "housing",
+      "page": 1,
+      "filename": "housing.pdf",
+      "text": "Pine Residence rooms include internet access. Rent is 250 credits per month."
+    },
+    {
+      "document_id": "housing",
+      "page": 2,
+      "filename": "housing.pdf",
+      "text": "Pine Residence guests may stay for two nights. Residents must register guests at reception."
+    },
+    {
+      "document_id": "safety",
+      "page": 1,
+      "filename": "safety.pdf",
+      "text": "Linden Workshop safety training must be completed before laboratory access. Training is renewed annually."
+    }
+  ],
+  "cases": [
+    {
+      "id": "A01",
+      "question": "When do Cedar Academy applications close?",
+      "relevant_pages": [
+        "admissions:1"
+      ],
+      "category": "direct"
+    },
+    {
+      "id": "A02",
+      "question": "What documents must be submitted with the application form?",
+      "relevant_pages": [
+        "admissions:1"
+      ],
+      "category": "direct"
+    },
+    {
+      "id": "A03",
+      "question": "Is there an application fee at Cedar Academy?",
+      "relevant_pages": [
+        "admissions:2"
+      ],
+      "category": "direct"
+    },
+    {
+      "id": "A04",
+      "question": "How much is the admission deposit after acceptance?",
+      "relevant_pages": [
+        "admissions:2"
+      ],
+      "category": "direct"
+    },
+    {
+      "id": "A05",
+      "question": "Can I initially apply with a national identity card?",
+      "relevant_pages": [
+        "admissions:3"
+      ],
+      "category": "direct"
+    },
+    {
+      "id": "A06",
+      "question": "What is required before enrollment at Cedar Academy?",
+      "relevant_pages": [
+        "admissions:3"
+      ],
+      "category": "paraphrase"
+    },
+    {
+      "id": "A07",
+      "question": "How many books can a Birch Library member borrow at once?",
+      "relevant_pages": [
+        "library:1"
+      ],
+      "category": "paraphrase"
+    },
+    {
+      "id": "A08",
+      "question": "When does Birch Library open on Fridays?",
+      "relevant_pages": [
+        "library:2"
+      ],
+      "category": "direct"
+    },
+    {
+      "id": "A09",
+      "question": "What is the charge for a lost library book?",
+      "relevant_pages": [
+        "library:3"
+      ],
+      "category": "direct"
+    },
+    {
+      "id": "A10",
+      "question": "How long after delivery can I claim an Orchid Store refund?",
+      "relevant_pages": [
+        "refunds:1"
+      ],
+      "category": "paraphrase"
+    },
+    {
+      "id": "A11",
+      "question": "Who pays for return shipping?",
+      "relevant_pages": [
+        "refunds:1"
+      ],
+      "category": "direct"
+    },
+    {
+      "id": "A12",
+      "question": "How quickly are refunds processed after inspection?",
+      "relevant_pages": [
+        "refunds:2"
+      ],
+      "category": "direct"
+    },
+    {
+      "id": "A13",
+      "question": "Can gift cards be refunded?",
+      "relevant_pages": [
+        "refunds:2"
+      ],
+      "category": "paraphrase"
+    },
+    {
+      "id": "A14",
+      "question": "How long do Maple Research visits last?",
+      "relevant_pages": [
+        "travel:1"
+      ],
+      "category": "direct"
+    },
+    {
+      "id": "A15",
+      "question": "What is the maximum travel reimbursement and what proof is needed?",
+      "relevant_pages": [
+        "travel:2"
+      ],
+      "category": "paraphrase"
+    },
+    {
+      "id": "A16",
+      "question": "When do Nimbus API credentials become invalid?",
+      "relevant_pages": [
+        "technical:1"
+      ],
+      "category": "paraphrase"
+    },
+    {
+      "id": "A17",
+      "question": "What HTTP status follows exceeding the Nimbus API request limit?",
+      "relevant_pages": [
+        "technical:2"
+      ],
+      "category": "direct"
+    },
+    {
+      "id": "A18",
+      "question": "For how many days are Nimbus backups retained?",
+      "relevant_pages": [
+        "technical:3"
+      ],
+      "category": "paraphrase"
+    },
+    {
+      "id": "A19",
+      "question": "Is internet included in Pine Residence rent?",
+      "relevant_pages": [
+        "housing:1"
+      ],
+      "category": "direct"
+    },
+    {
+      "id": "A20",
+      "question": "Where do residents register guests?",
+      "relevant_pages": [
+        "housing:2"
+      ],
+      "category": "direct"
+    },
+    {
+      "id": "A21",
+      "question": "How frequently must Linden Workshop safety training be renewed?",
+      "relevant_pages": [
+        "safety:1"
+      ],
+      "category": "direct"
+    },
+    {
+      "id": "A22",
+      "question": "What is the Cedar Academy application deadline and deposit amount?",
+      "relevant_pages": [
+        "admissions:1",
+        "admissions:2"
+      ],
+      "category": "multi_source"
+    },
+    {
+      "id": "A23",
+      "question": "When is Birch Library closed and what is the loan duration?",
+      "relevant_pages": [
+        "library:1",
+        "library:2"
+      ],
+      "category": "multi_source"
+    },
+    {
+      "id": "A24",
+      "question": "What are the Maple Research weekly stipend and travel reimbursement cap?",
+      "relevant_pages": [
+        "travel:1",
+        "travel:2"
+      ],
+      "category": "multi_source"
+    },
+    {
+      "id": "A25",
+      "question": "What is the Nimbus API token expiry and request limit?",
+      "relevant_pages": [
+        "technical:1",
+        "technical:2"
+      ],
+      "category": "multi_source"
+    },
+    {
+      "id": "A26",
+      "question": "How much is Pine Residence rent and how long may guests stay?",
+      "relevant_pages": [
+        "housing:1",
+        "housing:2"
+      ],
+      "category": "multi_source"
+    },
+    {
+      "id": "A27",
+      "question": "What is the Orchid Store refund request period and processing time?",
+      "relevant_pages": [
+        "refunds:1",
+        "refunds:2"
+      ],
+      "category": "multi_source"
+    },
+    {
+      "id": "U01",
+      "question": "What is the scholarship interview date for Cedar Academy?",
+      "relevant_pages": [],
+      "category": "near_domain_negative"
+    },
+    {
+      "id": "U02",
+      "question": "Does Cedar Academy require an IELTS score of 7?",
+      "relevant_pages": [],
+      "category": "near_domain_negative"
+    },
+    {
+      "id": "U03",
+      "question": "What is Birch Library's overdue fine per day?",
+      "relevant_pages": [],
+      "category": "near_domain_negative"
+    },
+    {
+      "id": "U04",
+      "question": "Which countries does Orchid Store ship to?",
+      "relevant_pages": [],
+      "category": "near_domain_negative"
+    },
+    {
+      "id": "U05",
+      "question": "What is the Maple Research flight cancellation policy?",
+      "relevant_pages": [],
+      "category": "near_domain_negative"
+    },
+    {
+      "id": "U06",
+      "question": "Which Nimbus API encryption algorithm is used?",
+      "relevant_pages": [],
+      "category": "near_domain_negative"
+    },
+    {
+      "id": "U07",
+      "question": "Is there a Pine Residence pet policy?",
+      "relevant_pages": [],
+      "category": "near_domain_negative"
+    },
+    {
+      "id": "U08",
+      "question": "Which instructor teaches Linden Workshop safety training?",
+      "relevant_pages": [],
+      "category": "near_domain_negative"
+    },
+    {
+      "id": "U09",
+      "question": "What is the mass of Jupiter?",
+      "relevant_pages": [],
+      "category": "out_of_domain"
+    },
+    {
+      "id": "U10",
+      "question": "Who won the 1982 football championship?",
+      "relevant_pages": [],
+      "category": "out_of_domain"
+    },
+    {
+      "id": "U11",
+      "question": "What is the derivative of sine?",
+      "relevant_pages": [],
+      "category": "out_of_domain"
+    },
+    {
+      "id": "U12",
+      "question": "How do penguins migrate?",
+      "relevant_pages": [],
+      "category": "out_of_domain"
+    }
+  ]
+}
