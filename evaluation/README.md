@@ -72,6 +72,29 @@ independent random samples. Do not interpret overlapping intervals as a formal
 paired significance test. Latency is exploratory and hardware/cache/order
 dependent, not a production SLA.
 
+## Observed offline baseline
+
+The [first CI benchmark run](https://github.com/engdareenbassamesleem/ragsource/actions/runs/52712286865)
+completed successfully on 30 December 2026 (16 tests passed). The logged
+rounded results are:
+
+| k | Threshold | Recall@k | MRR | Unanswerable refusal | Decision accuracy |
+| ---: | ---: | ---: | ---: | ---: | ---: |
+| 1 | 0.20 | 85.2% | 0.963 | 33.3% | 79.5% |
+| 3 | 0.20 | 100.0% | 0.981 | 33.3% | 79.5% |
+| 5 | 0.20 | 100.0% | 0.981 | 33.3% | 79.5% |
+| 5 | 0.40 | 74.1% | 0.815 | 41.7% | 71.8% |
+| 5 | 0.60 | 16.7% | 0.185 | 91.7% | 41.0% |
+
+At the default threshold, all 27 answerable queries were accepted, but only
+4 of 12 unanswerable queries were refused (8 false accepts). Increasing the
+threshold to 0.60 improved refusal (11/12) while sharply reducing retrieval
+recall. This is the expected coverage/rejection trade-off. Perfect recall on
+this small dataset does not imply perfect precision or answer correctness.
+These are observed lexical-baseline results, **not** FastEmbed or Gemini scores.
+The full JSON report is available from the run's artifact while retained by
+GitHub.
+
 ## Limitations and next experiment
 
 - Labels measure page relevance, not claim-level entailment, factual correctness,
